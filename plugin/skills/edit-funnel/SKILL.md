@@ -46,6 +46,8 @@ subcommand help for flags rather than guessing from an older example.
 Completion: an unambiguous target, one verified working folder, its remembered
 location or a reported registration blocker, and local/remote changes accounted for.
 
+For a substantial redesign of the funnel, [show the run on a FunnelsGrove page](references/run-page.md) from this point; a local correction needs no page.
+
 ## 2. Read the current implementation contracts
 
 Refresh managed documentation with `fgrove docs --dir <local-dir>`, then read

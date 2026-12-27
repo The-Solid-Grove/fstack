@@ -48,6 +48,8 @@ References supply rhythm, screen jobs, composition and paywall structure. Their 
 
 Keep each stage as a clearly titled artifact in the conversation or the project's planning document (for example `PLAN.md` or `COPY.md`). Record which version of Pre-work and Emotional Arc the user approved so later work can reuse them without repeating the interview.
 
+When the hosted funnel exists, also [show the run on its FunnelsGrove page](../edit-funnel/references/run-page.md): the question round, Pre-work, the Emotional Arc with each screen's reference and psychology, the strategy approval and each screen's copy go to the page as they are ready. Before the funnel exists, work in the conversation and send what is already done once the session starts.
+
 ### 1. Understand the product
 
 Read the product brief, `PRODUCT_SENSE.md`, existing funnel, entry creative, offer and proof. Establish what the product does, its mechanism, who it serves, the advertised promise, pricing/access and limitations. Research before asking, then ask every missing fact in **one question round**. Cover what the later stages will need, so nothing interrupts design or build: entry variants (languages, segments, deep links from ads), offer facts (plans, prices, discount, trial, guarantee), brand assets, legal entity, and the high-value proof assets energy screens need: store rating, number of users, awards, expert backing, method name, catalogue size, real testimonials.
