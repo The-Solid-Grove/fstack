@@ -1,6 +1,6 @@
 # Showing the run on a FunnelsGrove page
 
-A funnel run can be shown to the person on a FunnelsGrove page tied to the funnel: its screens fill the page, appear as outlines in the `Design.md` colours, get their place in the Emotional Arc and are built one by one. Questions open as a popup on that page; Pre-work, `Design.md` and the arc open from buttons at the bottom; every built screen opens with why it is there and the reference it follows.
+A funnel run can be shown to the person on a FunnelsGrove page tied to the funnel: its screens fill the page, appear as outlines in the `Design.md` colours, get their place in the Emotional Arc and are built one by one. Questions open as a popup on that page; Pre-work, `Design.md` and the arc open from buttons at the bottom; every built screen opens with why it is there, its job and the emotion before and after.
 
 Use the page for a new or substantially redesigned funnel once the hosted funnel exists. Skip it for a local wording or styling correction, when the person declines it, and when `fgrove agent` is not a command of the installed CLI after updating it (say once that the page needs a newer CLI and continue in the conversation).
 
@@ -49,6 +49,8 @@ Every field is optional. Unknown fields and other values are rejected, with the 
   ],
   "prework": {
     "foundation": [["Product", "A 10-minute daily stretching app"], ["Audience", "Desk workers, 30 to 50"]],
+    "problems": [{ "problem": "Stiff back after a day at a desk", "failure": "Random videos ignore which areas are tight", "barrier": "'I am just not flexible'",
+      "value": "A routine built from their own tight spots", "higherValue": "At home in their body again" }],
     "anchor": "Stiffness from sitting all day",
     "transformation": "From stiff by 3 pm to moving freely in 30 days",
     "inventory": [{ "asset": "Store rating", "status": "confirmed" }, { "asset": "Number of users", "status": "open" }],
@@ -76,6 +78,7 @@ Every field is optional. Unknown fields and other values are rejected, with the 
 ```
 
 - `role` is the rhythm strip letter: `Q` question, `E` energy screen, `M` profile mirror, `L` loading, `P` plan reveal, `@` email, `$` paywall.
+- `problems` is the five-column Pre-work table, one row per meaningful problem: `problem`, `failure` (why current solutions fail), `barrier` (to buying), `value` (concrete benefit), `higherValue` (who they become). Always send it with `prework`. All five fields are required.
 - `fuel` is the visitor's energy after the screen, 0 to 100, from the arc's fuel mark; the page shows `+` when it rises and `−` when it falls.
 - `why` is the psychology in one or two sentences for the person, taken from the arc's job and Pre-work link.
 - `reference` is the library screen the composition follows: the funnel's name, the position, the image URL printed by `fgrove references step <funnel-id> <position>`, and what is borrowed. Give one to every energy screen, the mirror, the plan reveal, the email screen and the paywall.
@@ -89,6 +92,6 @@ Every field is optional. Unknown fields and other values are rejected, with the 
   - `plan`: `headline`, `body`, `weeks`
   - `email`: `headline`, `body`, `cta`
   - `paywall`: `headline`, `benefits`, `plans` (`name`, `price`, `per`, optional `badge`), `cta`, `terms`
-- `imageUrl` is the address printed by `fgrove agent screenshot` for a screenshot of the built step at the phone size used for QA; once present, the page shows it instead of the drawing.
+- `imageUrl` is the address printed by `fgrove agent screenshot` for a screenshot of the built step at the phone width used for QA, over the full length of the screen: a paywall or another long screen scrolls on the page. When the step scrolls inside its own container, set the browser height to that container's `scrollHeight` before the capture; once present, the page shows it instead of the drawing.
 
 The page is a view of the run, not its record: Pre-work, the arc, the copy and `Design.md` still live in the project's files as the skills describe, and missing proof stays marked `[PROOF: …]` on the page as in the copy.
