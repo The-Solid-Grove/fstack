@@ -56,6 +56,8 @@ Creation waits only for downloadable draft source, while the initial preview con
 
 After a successful download, [remember this folder](../edit-funnel/references/local-workspace.md#remember-the-folder) with its API, workspace ID, and returned funnel ID so later edits reuse it.
 
+Then [show the run on a FunnelsGrove page](../edit-funnel/references/run-page.md): start the session for the new funnel, give the person the page URL, and from here on ask the intake questions on that page and send each finished part of the work to it.
+
 Read the downloaded `AGENTS.md` and `docs/funnelsgrove/START-HERE.md`. Managed documentation is the implementation authority, including the exact step-type pages for edited screens. Preserve generated runtime configuration, source structure, image optimization, and ignored environment files.
 
 Completion: new hosted funnel ID, downloaded source and sync manifest, and current managed docs. An account or setup failure remains a named blocker; a filesystem copy does not satisfy this step.

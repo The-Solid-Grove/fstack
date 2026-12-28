@@ -50,6 +50,8 @@ according to the project's conventions.
 Completion: the design has an identified product, reusable design constraints,
 approved strategic sources, and usable content for every in-scope screen.
 
+When the run is [shown on a FunnelsGrove page](../edit-funnel/references/run-page.md), send the `Design.md` tone, rules and colour, type and radius tokens as `design` once they are settled, and after each screen is implemented and checked upload its screenshot and raise `built`.
+
 ## 2. Inventory patterns and inspect references
 
 Create or extend `screen-map.md` using the approved screen IDs. For each screen,
